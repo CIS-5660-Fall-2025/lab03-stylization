@@ -1,6 +1,16 @@
 # Lab 05 - Stylization!
 Let's practice adding stylization to a 3D scene using Unity's shader graph!
 
+# PUZZLE 1
+<img width="686" height="379" alt="image" src="https://github.com/user-attachments/assets/5f374e8e-828a-412a-811b-9f7f07a15c3f" />
+
+# PUZZLE 2
+<img width="776" height="454" alt="image" src="https://github.com/user-attachments/assets/92d091e3-f0da-4fb8-b8b4-216c5a0cd552" />
+
+# PUZZLE 3
+<img width="731" height="431" alt="image" src="https://github.com/user-attachments/assets/45d0d5c7-030c-41b0-9897-119c61d1dc15" />
+
+
 ## Introduction
 We will be stylizing a "toon" look by creating a shader in Unity that supports shadows and multiple lights in real-time! In the process, you will gain some familiarity with Unity’s shader graph.
 
@@ -31,6 +41,7 @@ The goal of each puzzle will be to replicate the look of each puzzle’s image.
 ### 3. Puzzle 3: Stylized Shadow
 
 <img width="436" alt="277998492-be35de1e-1157-4a6e-b4ea-ba015f2750c9" src="https://github.com/CIS-566-Fall-2023/lab05-stylization/assets/1758825/d60cb866-ea00-4f4b-8d53-c85fa1b170f6">
+
 
    * Use one of the provided texture png’s in order to add a screenspace shadow pattern onto the shadows of the scene!
    * Hint 1: What does the "ShadowAttenuation" variable do?
