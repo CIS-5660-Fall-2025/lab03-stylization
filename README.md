@@ -1,3 +1,11 @@
+
+<img width="722" height="470" alt="part 0" src="https://github.com/user-attachments/assets/153a823e-0ff7-4511-827c-de15c7d5f18c" />
+
+<img width="374" height="330" alt="part 1" src="https://github.com/user-attachments/assets/e3938de9-b30b-4440-ba3e-21f39c8115d3" />
+
+<img width="822" height="483" alt="part 2" src="https://github.com/user-attachments/assets/22c28b1f-5f8b-449d-9189-64170dd6f8d7" />
+
+
 # Lab 05 - Stylization!
 Let's practice adding stylization to a 3D scene using Unity's shader graph!
 
