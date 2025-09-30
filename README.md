@@ -1,3 +1,11 @@
+Results:
+
+![Result Image 1](puzzle1.png)
+
+![Result Image 2](puzzle2.png)
+
+![Result Image 3](puzzle3.png)
+
 # Lab 05 - Stylization!
 Let's practice adding stylization to a 3D scene using Unity's shader graph!
 
