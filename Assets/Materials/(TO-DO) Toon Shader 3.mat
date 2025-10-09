@@ -48,7 +48,7 @@ Material:
     - _ADDITIONAL_LIGHTS: 1
     - _HIghlight_Threshold: 0.94
     - _MAIN_LIGHT_SHADOWS_CASCADE: 1
-    - _Midtone_Threshold: 0.5
+    - _Midtone_Threshold: 0.426
     - _QueueControl: 0
     - _QueueOffset: 0
     - _SHADOWS_SOFT: 1
